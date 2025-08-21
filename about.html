@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - TravelEase</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+        }
+        
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 3rem;
+            background-color: #2a5f8a;
+            color: white;
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #f8b400;
+        }
+        
+        /* About Page Content */
+        .about-page {
+            padding-top: 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 100px 2rem 2rem;
+        }
+        
+        .page-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2a5f8a;
+            font-size: 2.5rem;
+        }
+        
+        .about-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+        
+        .about-section h2 {
+            color: #2a5f8a;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+        
+        .about-section p {
+            margin-bottom: 1.2rem;
+            color: #555;
+        }
+        
+        /* Team Section */
+        .team-section {
+            margin-top: 3rem;
+        }
+        
+        .team-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #2a5f8a;
+            font-size: 2rem;
+        }
+        
+        .team-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+        
+        .team-member {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 350px;
+            transition: transform 0.3s;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-10px);
+        }
+        
+        .member-image {
+            height: 300px;
+            width: 100%;
+            overflow: hidden;
+        }
+        
+        .member-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .member-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .member-info h3 {
+            color: #2a5f8a;
+            margin-bottom: 0.5rem;
+        }
+        
+        .member-info p.position {
+            color: #f8b400;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        
+        .member-info p.bio {
+            color: #555;
+            font-size: 0.9rem;
+        }
+        
+        /* Values Section */
+        .values-section {
+            margin-top: 4rem;
+        }
+        
+        .values-title {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #2a5f8a;
+            font-size: 2rem;
+        }
+        
+        .values-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: center;
+        }
+        
+        .value-card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 350px;
+            text-align: center;
+        }
+        
+        .value-card h3 {
+            color: #2a5f8a;
+            margin-bottom: 1rem;
+        }
+        
+        .value-card p {
+            color: #555;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #2a5f8a;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 1rem 0;
+            list-style: none;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Travella.</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <main class="about-page">
+        <h1 class="page-title">Our Story</h1>
+        
+        <section class="about-section">
+            <h2>Who We Are</h2>
+            <p>Travella was founded in 2025 with a simple mission: to make travel planning effortless and enjoyable. What started as a small team of passionate travelers has grown into a trusted travel company serving thousands of clients worldwide.</p>
+            <p>We believe that travel should be about creating unforgettable experiences, not stressing over logistics. Our team of experts handles all the details so you can focus on making memories.</p>
+        </section>
+        
+        <section class="about-section">
+            <h2>Our Mission</h2>
+            <p>To provide personalized, seamless travel experiences that exceed expectations. We go beyond typical tourism to create journeys that are authentic, immersive, and tailored to your unique interests.</p>
+            <p>Whether you're looking for a relaxing beach getaway, an adventurous trek through the mountains, or a cultural immersion in a historic city, we'll design the perfect itinerary for you.</p>
+        </section>
+        
+        
+        <section class="values-section">
+            <h2 class="values-title">Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>Authenticity</h3>
+                    <p>We provide genuine local experiences that go beyond tourist attractions to help you connect with each destination.</p>
+                </div>
+                
+                <div class="value-card">
+                    <h3>Excellence</h3>
+                    <p>From five-star hotels to hidden gems, we curate only the best experiences for our clients.</p>
+                </div>
+                
+                <div class="value-card">
+                    <h3>Personalization</h3>
+                    <p>Your trip is designed around your interests, preferences, and travel style - never a one-size-fits-all approach.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>© 2025 Travella. All rights reserved.</p>
+        <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">FAQ</a></li>
+        </ul>
+    </footer>
+</body>
+</html>

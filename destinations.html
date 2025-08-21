@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Travel Destinations</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+        }
+        
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 3rem;
+            background-color: #2a5f8a;
+            color: white;
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #f8b400;
+        }
+        
+        /* Main Content */
+        .destinations-page {
+            padding-top: 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 100px 2rem 2rem;
+        }
+        
+        .page-title {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2a5f8a;
+            font-size: 2.5rem;
+        }
+        
+        .page-description {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            font-size: 1.1rem;
+            color: #555;
+        }
+        
+        /* Destinations Grid */
+        .destinations-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+        
+        .destination-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 350px;
+            transition: transform 0.3s;
+        }
+        
+        .destination-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .destination-image {
+            height: 220px;
+            width: 100%;
+            overflow: hidden;
+        }
+        
+        .destination-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .destination-card:hover .destination-image img {
+            transform: scale(1.05);
+        }
+        
+        .destination-info {
+            padding: 1.5rem;
+        }
+        
+        .destination-info h3 {
+            color: #2a5f8a;
+            margin-bottom: 0.8rem;
+            font-size: 1.4rem;
+        }
+        
+        .destination-info p {
+            color: #555;
+            margin-bottom: 1.2rem;
+            font-size: 0.95rem;
+        }
+        
+        .price {
+            font-weight: bold;
+            color: #28a745;
+            font-size: 1.1rem;
+            margin-bottom: 1.2rem;
+        }
+        
+        /* Filter Section */
+        .filter-section {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .filter-btn {
+            padding: 0.6rem 1.2rem;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background: #2a5f8a;
+            color: white;
+            border-color: #2a5f8a;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #2a5f8a;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 3rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 1rem 0;
+            list-style: none;
+        }
+        
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><span>Travella.</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <main class="destinations-page">
+        <h1 class="page-title">Discover Amazing Destinations</h1>
+        <p class="page-description">Explore our curated selection of handpicked travel destinations from around the world.</p>
+        
+        <div class="destinations-grid">
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="3bf33993.avif" alt="Luxury beach resort with overwater bungalows in Maldives">
+                </div>
+                <div class="destination-info">
+                    <h3>Maldives Paradise</h3>
+                    <p>Experience the ultimate luxury in these stunning overwater villas with crystal clear waters.</p>
+                    <button class="filter-btn">View Details</button>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="rome.avif" alt="Ancient Colosseum in Rome during sunset">
+                </div>
+                <div class="destination-info">
+                    <h3>Rome, Italy</h3>
+                    <p>Step back in time and explore the ancient wonders of the Roman Empire.</p>
+                    <button class="filter-btn">View Details</button>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="amst.jpeg" alt="Snow covered Swiss Alps with traditional chalet">
+                </div>
+                <div class="destination-info">
+                    <h3>Amsterdam</h3>
+                    <p>Wandering through Amsterdam’s canals or biking like a local</p>
+                    <button class="filter-btn">View Details</button>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="bali.jpeg" alt="Beautiful beaches in Bali with sunset and palm trees">
+                </div>
+                <div class="destination-info">
+                    <h3>Bali, Indonesia</h3>
+                    <p>Tropical paradise with lush greenery, stunning beaches, and rich culture.</p>
+                    <button class="filter-btn">View Details</button>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="cairo.jpeg" alt="Pyramids of Giza with clear blue sky">
+                </div>
+                <div class="destination-info">
+                    <h3>Cairo, Egypt</h3>
+                    <p>Discover ancient Egyptian civilization and marvel at the Great Pyramids.</p>
+                    <button class="filter-btn">View Details</button>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <div class="destination-image">
+                    <img src="tokyo.jpeg" alt="Tokyo cityscape with neon lights and skyscrapers">
+                </div>
+                <div class="destination-info">
+                    <h3>Tokyo, Japan</h3>
+                    <p>Experience the perfect blend of traditional culture and cutting-edge technology.</p>
+                    <button class="filter-btn">View Details</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">FAQ</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
